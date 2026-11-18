@@ -67,7 +67,7 @@ export function DemoForm() {
           <option>2.001 a 10.000</option>
           <option>Mais de 10.000</option>
         </select>
-        {errors.vidas && <span className="mt-1 block text-xs text-destructive">{errors.vidas}</span>}
+        {errors["vidas"] && <span className="mt-1 block text-xs text-destructive">{errors["vidas"]}</span>}
       </label>
       <button disabled={status === "loading"} className="group flex w-full items-center justify-center gap-2 rounded-full bg-brand px-6 py-4 text-sm font-semibold uppercase tracking-wide text-primary-foreground shadow-glow transition hover:scale-[1.02] disabled:opacity-70">
         {status === "loading" ? <Loader2 className="size-4 animate-spin" /> : null}
