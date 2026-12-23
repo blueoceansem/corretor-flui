@@ -11,9 +11,9 @@ import { DemoForm } from "@/components/landing/DemoForm";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Flui — Software de gestão para corretoras de seguros e benefícios" },
+      { title: "Flui — Software de gestão para corretoras de benefícios" },
       { name: "description", content: "Organize contratos, beneficiários, movimentações e processos financeiros da sua corretora em um só lugar. Agende uma demonstração." },
-      { property: "og:title", content: "Flui — Gestão para corretoras de seguros e benefícios" },
+      { property: "og:title", content: "Flui — Gestão para corretoras de benefícios" },
       { property: "og:description", content: "Integrações com operadoras, automações e recursos inteligentes para a sua corretora." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -130,7 +130,7 @@ function Hero() {
           </h1>
           <Reveal delay={500}>
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-              Conheça a Flui, o software de gestão desenvolvido para corretoras de seguros e benefícios que precisam organizar contratos, beneficiários, movimentações e processos financeiros em um só lugar.
+              Conheça a Flui, o software de gestão desenvolvido para corretoras de benefícios que precisam organizar contratos, beneficiários, movimentações e processos financeiros em um só lugar.
             </p>
             <p className="mt-4 leading-relaxed text-muted-foreground">
               Conte com integrações com operadoras, automações e recursos inteligentes para simplificar as tarefas da sua equipe e acompanhar o crescimento da sua carteira.
@@ -221,7 +221,7 @@ function BreakBand() {
 
 function Solution() {
   const items = [
-    ["Planos de saúde", "gestão de contratos de planos empresariais.", HeartPulse],
+    ["Planos de saúde", "gestão de contratos de planos de saúde.", HeartPulse],
     ["Seguros de vida", "acompanhamento dos contratos de seguro de vida dos clientes.", ShieldCheck],
     ["Planos odontológicos", "gestão de contratos odontológicos.", Smile],
   ] as const;

@@ -82,7 +82,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Flui — Software de gestão para corretoras" },
-      { name: "description", content: "Software de gestão para corretoras de seguros e benefícios." },
+      { name: "description", content: "Software de gestão para corretoras de benefícios." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
